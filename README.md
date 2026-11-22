@@ -98,6 +98,17 @@
         </h4>
       </td>
     </tr>
+    <tr>
+      <td width=200px>
+        <h4 align="center">
+          <a href="/rio">
+            <img height="50" width="50" src="/rio/rio-logo.png"/>
+            <br/>
+            Rio Terminal
+          </a>
+        </h4>
+      </td>
+    </tr>
   </tbody>
 </table>
 
