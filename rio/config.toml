@@ -1,0 +1,24 @@
+# See the full configuration reference: https://rioterm.com/docs/config
+scrollback-history-limit = 50000
+copy-on-select = true
+
+[shell]
+program = "/opt/homebrew/bin/bash"
+args = ["--login"]
+
+[fonts]
+# family = "IBM Plex Mono"
+family = "Menlo"
+size = 13
+
+[bindings]
+keys = [
+  # Tab navigation
+  { key = "right", with = "super | shift", action = "SelectNextTab" },
+  { key = "left", with = "super | shift", action = "SelectPrevTab" },
+
+  # Split panes (tmux-style)
+  { key = "5", with = "control", action = "SplitRight" },
+  { key = "'", with = "control", action = "SplitDown" },
+  { key = "'", with = "control", action = "SelectNext" },
+]
