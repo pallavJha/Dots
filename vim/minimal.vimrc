@@ -10,7 +10,7 @@ inoremap <c-w> <nop>
 " set regexpengine=0
 
 " Colorscheme
-colorscheme retrobox
+colorscheme wildcharm
 syntax enable
 set background=dark
 
