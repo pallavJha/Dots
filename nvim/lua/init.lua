@@ -34,6 +34,7 @@ vim.pack.add({
 require('treesitter-config')
 require('nerdtree')
 require('fzf-config')
+require('lsp.python')
 
 -- Clear Retrobox's reverse attribute so airline's colors display as defined.
 -- vim.cmd('highlight StatusLine gui=NONE cterm=NONE')
